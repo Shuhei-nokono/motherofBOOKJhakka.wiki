@@ -1,0 +1,4 @@
+Welcome to the JPT2024hakka wiki!
+
+役に立った知識を貼ります。
+https://qiita.com/KazuyaInoue/items/b14669e2fae9dda78229
